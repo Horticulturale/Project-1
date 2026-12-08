@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Yellowstone Gallery: Gallery</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        /* Header/logo Title */
+        .header {
+            background-image: url(images/Yellowstone_26/porcelainbasin.webp);
+            background-size: 100%;
+            background-position-x: center;
+            background-position-y: 44.5%;
+            color: black;
+        }
+
+        /* Style the top navigation bar */
+        .navbar {
+            background-color: #d5aa9f;
+        }
+
+        /* Style the navigation bar links */
+        .navbar a {
+            color: white;
+        }
+
+        /* Change color on hover */
+        .navbar a:hover {
+            background-color: #cae5ec;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Yellowstone Gallery</h1>
+        <p>A picture-based tour of my trip through Yellowstone</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="index.html">Gallery</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Submissions and Contact</a>
+    </nav>
+
+    <main class="main">
+
+        <!-- Introductory segment. Layered main class due to it looking weird without it. -->
+        <section class='main' style="padding-top:0px">
+            
+            <h1>Welcome</h1>
+
+            <p>
+                The following gallery is a multi-paged collection of pictures of yellowstone's natural and geothermal
+                features, its wildlife, and other interesting items, taken from August 4th through 8th by my family and
+                I. The navigation bar will allow you to navigate through the gallery, your custom favorites tab, and a
+                form you're able to send emails to me through.
+            </p>
+
+            <p>The very first thing you should know about Yellowstone is that it is not a "supervolcano," in fact
+                that term is effectively meaningless. What Yellowstone actually is, is a "caldera," a large
+                underground reservoir of mostly-solid magma, capable of producing "supereruptions."
+            </p>
+
+            <img src="images/yellowstone-map-scaled-1.jpg" alt="A map of yellowstone." class="centered_image"
+                style="width: 100%; max-width: 600px;">
+
+            <p>The park itself is quite large and consists of two primary loops and five entrances. Though it may
+                not seem like it, most parts of Yellowstone are quite a large distance from each other, and given the
+                fairly low speed limit of approximately 35mph (56 km/h), it's impossible to see everything
+                in a single day (hence a four day trip).
+            </p>
+
+        </section>
+
+        <!-- Dynamically loaded gallery -->
+        
+        <section id="galleryGrid">
+        </section>
+
+        <!-- Script for dynamically loading the gallery -->
+        <script src="gallery.js"></script>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p style="font-size:large; font-weight: bold;">Credit to my father for a majority of these photos</p>
+        <p style="font-weight: bold;"><a href="https://www.nps.gov/yell/index.htm">Yellowstone's Official Website</a>
+        </p>
+        <p style="font-size:xx-small"><a href="images/Yellowstone_26/buffalo_actuallybison.webp">
+                The Buffalo</a></p>
+    </footer>
+
+</body>
+
+</html>

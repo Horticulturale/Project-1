@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Web Programming</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <!-- Swapper -->
+
+    <script>
+        function swapContents() {
+            var p1 = document.getElementById("para1");
+            var p2 = document.getElementById("para2");
+            const temp = p1.textContent;
+            p1.textContent = p2.textContent;
+            p2.textContent = temp;
+        }
+    </script>
+
+    <h3>Swapper</h3>
+    <p id="para1">Hello!</p>
+    <p id="para2">Goodbye!</p>
+    <button onclick="swapContents()">Swap</button>
+    <hr>
+
+    <!-- Placing Emphasis -->
+
+    <script>
+        function emphasize() {
+            // YOU FILL IN HERE
+            // Change the style of the element tagged with the id placeForEmphasis.
+            // Change its color, make it italic and highlight it in yellow
+            // using the <span> tag. For a list of all style attributes you can
+            // change go here: http://www.w3schools.com/jsref/dom_obj_style.asp
+            const emphasis = document.getElementById("placeForEmphasis");
+            emphasis.style.cssText = "background-color:yellow; font-style:italic;"
+        }
+    </script>
+
+    <h3>Placing Emhpasis</h3>
+    <p>Fall just started but I am already over the <span id="placeForEmphasis">bitter</span> cold.</p>
+    <button onclick="emphasize()">Emphasize</button>
+    <hr>
+
+    <!-- Tiny Calculator -->
+
+    <script>
+        function calculate() {
+            var operand1 = Number(document.getElementById("operand1").value);
+            if (isNaN(operand1)) {
+                window.alert("Operand 1 not a number!");
+                return;
+            }
+
+            var operand2 = Number(document.getElementById("operand2").value);
+            if (isNaN(operand2)) {
+                window.alert("Operand 2 not a number!");
+                return;
+            }
+
+            var operation = document.getElementById("operation").value;
+            let out = 0
+            if (operation == "addition")
+                out = operand1 + operand2;
+            else if (operation == "subtraction")
+                out = operand1 - operand2;
+            else if (operation == "multiplication")
+                out = operand1 * operand2;
+            else if (operation == "division")
+                out = operand1 / operand2;
+            document.getElementById("answer").innerHTML = out;
+        }
+    </script>
+
+    <h3>Tiny Calculator</h3>
+    <input type="number" id="operand1">
+    <select id="operation">
+        <option value="addition">+</option>
+        <option value="subtraction">-</option>
+        <option value="multiplication">*</option>
+        <option value="division">/</option>
+    </select>
+    <input type="number" id="operand2">
+    =&nbsp;<span id="answer"></span>
+    <button onclick="calculate()">Calculate</button>
+    <hr>
+
+    <!-- Powers of 2 Table -->
+
+    <script>
+        function generatePowersTable() {
+            let tableHTML = "<table><th>Power Expression Result</th>";
+            for (let i = 1; i <= 16; i++) {
+                tableHTML += "<tr></tr>";
+                tableHTML += "<td>" + "2 ^ " + (i) + "</td>" + "<td>" + (2 ** i) + "</td>";
+            }
+            tableHTML += "</table>";
+
+            document.getElementById("powersTable").innerHTML = tableHTML;
+        }
+    </script>
+
+    <h3>Powers Table</h3>
+    <div id="powersTable"></div>
+
+    <button onclick="generatePowersTable()">Generate Table</button>
+    <hr>
+
+    <!--  Drawing a Game Grid with Flexbox -->
+
+    <style>
+        .gridStyle {
+            display: flex;
+            flex-wrap: wrap;
+            width: 320px;
+            /* 3 * 100px + 2 * 10px gap */
+            gap: 10px;
+        }
+
+        .square {
+            width: 100px;
+            height: 100px;
+            background-color: rgba(240, 153, 153, 0.663);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+
+    <div class="gridStyle" id="grid"></div>
+    <button onclick="drawGameGridWithFlexbox()">Draw Game Grid with Flexbox</button>
+    <script>
+        function drawGameGridWithFlexbox() {
+            const grid = document.getElementById("grid");
+            grid.innerHTML = "";
+            for (let i = 0; i < 9; i++) {
+                const square = document.createElement("div");
+                square.className = "square";
+                square.textContent = i + 1;
+                grid.appendChild(square);
+            }
+        }
+    </script>
+
+</body>
+
+</html>

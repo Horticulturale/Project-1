@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="changePicture()">Change the picture</button><br>
+    <img id="box" height="400px"
+        src="https://www.uvm.edu/d10-files/styles/default_1920/public/images/2026-11/cropped_DSC_9853-2.jpg.webp">
+
+
+    <script>
+        const newImage = document.createElement("img");
+        newImage.src = "https://www.uvm.edu/d10-files/styles/750_width_fluid_medium/public/images/2026-02/DJI_0263.jpg.webp"
+
+        function changePicture() {
+            const imageElement = document.getElementById("box");
+            imageElement.src = "https://www.uvm.edu/d10-files/styles/750_width_fluid_medium/public/images/2025-12/IMG_0868.JPG.webp";
+
+            const body = document.querySelector("body");
+            body.append(newImage);
+        }
+    </script>
+</body>
+
+</html>

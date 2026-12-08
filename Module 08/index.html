@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 8</title>
+</head>
+
+<body>
+
+    <p id="tempresult">
+
+
+        <script>
+
+            function fahrenheitToCelsius(fahrenheit) {
+                return (fahrenheit - 32) * 5 / 9;
+            }
+
+            let cel = fahrenheitToCelsius(212);
+            document.getElementById("tempresult").innerHTML = cel;
+        </script>
+
+    </p>
+    <script>
+        function sayHello(name) {
+            return "hello " + name + "!";
+        }
+        console.log(sayHello("page"));
+    </script>
+    <p id="student"></p>
+    <script>
+        const student =
+        {
+            name: "me",
+            number: "1",
+            major: "math"
+        }
+        document.getElementById("student").innerHTML = student.name;
+
+        /* const person = {
+             name: "bob",
+             address: {
+                 street: "123 main st",
+                 city: "new york",
+                 zip: "10001"
+             }
+         }*/
+
+        function person(aName, anAge) {
+            this.name = aName;
+            this.age = anAge;
+        }
+        let murat = new person("murat gungor", 50);
+        let me = new person("theman", 19);
+
+        console.log(me.name + " " + me.age)
+        const person1 = new person()
+
+        const add = (a, b) => a + b;
+        console.log(add(2, 3));
+
+        const person = {
+            firstname: 'Jane',
+            lastname: 'Doe',
+            fullname: function () {
+                return this.firstname + ' ' + this.lastname;
+            }
+        };
+        alert(person.fullname())
+    </script>
+
+
+
+</body>
+
+</html>

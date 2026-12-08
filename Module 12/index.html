@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        const person = {
+            name: "mason",
+            age: 45,
+            isProfessor: true
+        }
+        console.log(person.name);
+
+        let data = JSON.stringify(person)
+        console.log(data)
+        let obj = JSON.parse(data)
+        console.log("after parse: " + obj.name)
+
+        const course = {
+            title: "mason",
+            students: ["al", "bob", "hal"]
+        }
+        console.log(course.students[2])
+        const jsonCourse = JSON.stringify(course)
+        console.log(jsonCourse)
+        /*
+        JSON.stringify(obj)
+        JSON.parse(str)
+        */
+        fetch("https://jsonplaceholder.typicode.com//users").
+            then(response => response.json()).
+            then(json => console.log(json))
+
+
+
+    </script>
+    <!--
+    javascript object notation
+    stringify
+    parse
+    utf string key-value pairs
+    response.json()
+    parses JSON data from an http respnse into a native programming object
+    stores = setItem
+    retrieve = getItem
+    remove = removeItem
+    "json requires double quotes and to close every item"
+    -->
+    response.json()
+
+</body>
+
+</html>

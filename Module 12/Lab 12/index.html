@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #focus {
+            border: 2px solid black;
+            border-radius: 5px;
+            padding: 10px;
+            width: 800px;
+        }
+
+        #newQuoteBtn {
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="focus">
+        <h2>🌟 Daily Quote 🌟</h2>
+        <blockquote id="quoteText">Loading...</blockquote>
+        <p id="quoteAuthor"></p>
+
+        <button id="newQuoteBtn">Show Another Quote</button>
+
+        <script src="quote.js"></script>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <input type="radio" id="userid" placeholder="Username" required>
+        <br><label for="text">Text</label><br>
+        <textarea id="text" rows="4" columns="30" minlength="30">text</textarea>
+        <select>
+            <option>fart1</option>
+            <option>fart2</option>
+        </select>
+        <fieldset>
+            <legend>gender:</legend>
+            <input type="checkbox" required>
+        </fieldset>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <button onclick="getSelectedInterests()">
+
+        </button>
+        <button type="submit">login button</button>
+
+    </form>
+    <script>
+        const checked=document.querySelectorAll('input[name="interests"]')
+        const selectedvalues= Array.from(checked).map(cb)
+    </script>
+</body>
+
+</html>

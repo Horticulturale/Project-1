@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Yellowstone Gallery: Contact Me</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        /* Header/logo Title */
+        .header {
+            background-image: url(images/Yellowstone_26/porcelainbasin.webp);
+            background-size: 100%;
+            background-position-x: center;
+            background-position-y: 44.5%;
+            color: black;
+        }
+
+        /* Style the top navigation bar */
+        .navbar {
+            background-color: #d5aa9f;
+        }
+
+        /* Style the navigation bar links */
+        .navbar a {
+            color: white;
+        }
+
+        /* Change color on hover */
+        .navbar a:hover {
+            background-color: #cae5ec;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Yellowstone Gallery</h1>
+        <p>A picture-based tour of my trip through Yellowstone</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="index.html">Gallery</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Submissions and Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <h1>Send Me an Email</h1>
+
+        <!-- Feedback form for sending an email -->
+        <form action="sent.html" id="submission" method="get">
+
+            <label for="nameInput">Name:</label>
+            <input type="text" id="nameInput" name="nameInput" minlength="2" maxlength="100" title="Enter your name"
+                required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" title="Enter your email" required><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="50" title="Enter your message" required></textarea><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </main>
+
+    <!-- Small script that handles Form validation, e.g. trimming and wrongful submissions -->
+    <script>
+        const form = document.getElementById("submission");
+        const receivedName = document.getElementById("nameInput");
+
+        form.addEventListener("submit", function (event) {
+            const cleanName = receivedName.value.trim();
+            if (cleanName.length < receivedName.minLength) {
+                event.preventDefault();
+                return;
+            }
+            receivedName.value = cleanName;
+        });
+    </script>
+
+</body>
+
+</html>

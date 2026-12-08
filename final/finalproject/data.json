@@ -1,0 +1,344 @@
+[
+    {
+        "name": "West Thumb Geyser Basin",
+        "about": "West Thumb Geyser Basin is a somewhat small collection of mudpots, springs, and inactive or unpredictable geysers located on the southeast edge of the lower loop of Yellowstone's roads. Whilst not as grandiose or active as a fair amount of the other locations on this list, it still possesses a variety of intriguing features and stories. The basin is located beside West Thumb lake, which is itself a part of the greater Yellowstone Lake.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/thumbpotsholes.webp",
+                "alt": "Two vents near the water.",
+                "cap": "Lakeshore Geyser Vents",
+                "desc": "These two vents, though they may seem separate, are actually part of the same feature: Lakeshore Geyser. In the winter, when the snow melts away, these two vents are known to be entirely submerged in water."
+            },
+            {
+                "src": "images/Yellowstone_26/thumbpotsmicrobes.webp",
+                "alt": "Microbes living in the runoff of a hot spring.",
+                "cap": "Microbes from Hot Spring Runoff",
+                "desc": "Pictured here is a hot spring, hidden by its own steam, caused either by air or water temperature, or both. The colorful brown, orange, and yellow are microscopic archaea and bacteria, which thrive in heat that would be deadly to us."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/IMG_7256.webp",
+                "alt": "A blue hot spring. Used to be black but isn't any more.",
+                "cap": "(Not So) Black Pool",
+                "desc": "Pictured above are the deep blue waters of Yellowstone's Black Pool. Though the name is misleading, it was once true; the spring used to be far colder, allowing dark-colored bacteria to thrive. Nowadays, suspended particulets give it this blue color."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/IMG_7266.webp",
+                "alt": "West Thumb Geyser Basin as a whole, with the lake in the background.",
+                "cap": "View of the Basin",
+                "desc": "A view of the West Thumb Geyser Basin, with West Thumb lake in the background. West Thumb lake is actually much deeper than most of its neighboring body of water, at about 320 feet deep. This is due to West Thumb itself being its own small caldera."
+            }
+        ]
+    },
+    {
+        "name": "Mammoth Hot Springs",
+        "about": "Mammoth Hot Springs are a collection of springs heavily saturated with calcium carbonate, the main compound in limestone. This hardens very quickly and, combined with the microorganisms—thermophiles and thermoacidophiles, which mean \"heat lovers\" and \"heat and acid lovers\" respectively—that reside upon the surface and often pile up on other microorganisms' remains, they create incredibly intricate patterns and step-like formations. Visible geological change occurs here, sometimes on an hourly basis.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/mammothcoolform.webp",
+                "alt": "Microorganisms on the side of a terrace.",
+                "cap": "Mammoth Springs' Microorganisms",
+                "desc": "Pictured here is the side of a terrace, the aforementioned microorganisms causing that side to turn to several different colors. The shape of the formations they reside upon come from ages of travertine and microorganisms piling upon each other."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothdeadforms.webp",
+                "alt": "Dead microorganisms on the side of a terrace.",
+                "cap": "Remains of Microorganism Colonies",
+                "desc": "This image shows an instance of recent change in flow. These microorganisms have been deprived of spring water and thus no longer have the means to survive; thus, they will solidify and may once day harbor more of themselves."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothshelfspring.webp",
+                "alt": "A hardened spring with microorganisms on and a sterilized terrace.",
+                "cap": "Hardened Hot Spring",
+                "desc": "The first thing that'll catch your eye is that ugly bulbous stone formation. This was at one point a hot spring that hardened over itself and sealed itself closed. Alongside this is a terrace bleached white. This is caused by springs becoming too hot for life."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothspring2.webp",
+                "alt": "A colorful spring atop a terrace.",
+                "cap": "The Top of a Terrace",
+                "desc": "This is a spring atop a terrace, with jagged mountains in the background. Here, you can see a variety of yellow microorganism, alongside a travertine shell formed over the surface of multiple springs. Fun fact: the yellow microorganisms here photosynthesize."
+            },
+            {
+                "src": "images/Yellowstone_26/mammoth_deadtrees.webp",
+                "alt": "Colorful springs and white terraces, with dead trees in the foreground.",
+                "cap": "Trees Consumed by Travertine",
+                "desc": "Here, you can see some of the active change that occurs in these terraces. These trees still remain here, albeit dead, buried beneath travertine and crystalized microorganisms. Heat and acid or silica are common tree-killers in Yellowstone."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothwaterwall.webp",
+                "alt": "Microorganisms coloring the side of a terrace, a sterilizing waterfall in the middle.",
+                "cap": "Scalding Spring Water",
+                "desc": "This terrace-side shows yet more microorganisms, feeding off of the spring water flowing from the spring above. The white patch is water too hot for the microorganisms, flowing down the side of the terrace. There are also some dead, half-buried trees here."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothshelfpools.webp",
+                "alt": "A step-shaped formation filled with water.",
+                "cap": "Shelf Pools",
+                "desc": "This is one of the many very strange formations present within the Mammoth Hot springs; formed by the fast deposition and growth of microorganisms upon themselves, there's a tendancy for flat or bowl-like formations to occur frequently."
+            },
+            {
+                "src": "images/Yellowstone_26/mammothjupiterupper.webp",
+                "alt": "The upper part of Juipter Terrace.",
+                "cap": "Jupiter Terrace",
+                "desc": "Jupiter Terrace, from afar. By far the largest and most eye-catching part of the Mammoth Hot Springs, it features its own spring, or several, cascading down several step-like formations. As you can see, the microorganisms on this terrace are thriving."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/honeycomb.webp",
+                "alt": "A strange honeycomb-shaped formation.",
+                "cap": "Weird Formation",
+                "desc": "This is a very strange coral or sea-sponge-like formation that we were able to photograph. Truthfully, I have no idea how this formed, but the microorganisms of Mammoth Hot Springs and their weird behaviors absolutely had a part in it."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/terracefar.webp",
+                "alt": "A flowing spring on a terrace, with mountains in the background.",
+                "cap": "Terrace-top Spring",
+                "desc": "Another hot spring, this time with a mountain view. The pictures of them hardly capture their actual scale; these are larger than swimming pools. This spring in particular bears formations that seem to flow, and it shows the surrounding, duller rock."
+            }
+        ]
+    },
+    {
+        "name": "Norris Geyser Basin",
+        "about": "Norris Geyser Basin, split into the more photogenic Porcelain Basin, and the more story-filled Back Basin, part of which was actually closed when we got there due to hydrothermal activity. Norris Geyser Basin as a whole is the most active place in yellowstone, and is often met with changes in its features. It has quite a bit of story, as well as harboring one of the world's few acidic geysers and one of the tallest unpredictable one too, being Steamboat Geyser.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/porcelainbasin.webp",
+                "alt": "Norris Geyser Basin's Porcelain Basin.",
+                "cap": "Steamy",
+                "desc": "Pictured here is my personal favorite destination, and perhaps the most visually striking destination in the park: Porcelain Basin. Ludicrous amounts of silica seep from the rock and crystalize, forming the foggy sky blue portions."
+            },
+            {
+                "src": "images/Yellowstone_26/porcelainbasin2.webp",
+                "alt": "The Porcelain Basin, from a slightly different angle.",
+                "cap": "Incredible Activity",
+                "desc": "Enormous collections of microbes are visible, alongside steaming vents, springs, and even geysers, the surrounding ground too hot for anything to grow. Alongside incredible heat and acidity, formations here take centuries to form, hence the flatness."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/porcelainfar.webp",
+                "alt": "Porcelain Basin from afar.",
+                "cap": "The Baisin and Silica Pools",
+                "desc": "A view of the Porcelain Basin from afar, showing off the numerous steaming springs and geysers, and the Basin's striking flatness. Visible closer are several silica-covered springs of varying thickness, each at a different age of such coverage."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/bluesprings.webp",
+                "alt": "More Silica-covered springs.",
+                "cap": "Life, Perservering",
+                "desc": "More silica-covered springs, alongside steaming springs. Surprisingly, despite the bleached-looking appearance of the nearby land and its proximity to the basin, trees are once again beginning to grow; the ground has likely cooled."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/geyserserrupting.webp",
+                "alt": "A small geyser errupting.",
+                "cap": "Active, Unpredictable Geysers",
+                "desc": "Although some of the many silica-covered springs may draw your attention, there are actually small geysers errupting in the back. This is not a very uncommon occurrence, but it is very random; every single geyser in this basin is such."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/billowing.webp",
+                "alt": "A billowing steam vent.",
+                "cap": "Billowing Steam Vent",
+                "desc": "Quite interestingly, activity seemed to increase a bit during our visit; this image is of a billowing steam vent from behind. It created a low rumble, audible from the entire porcelain basin. The weird trees died from it, absorbing too much silica."
+            },
+            {
+                "src": "images/Yellowstone_26/norrisalgae.webp",
+                "alt": "Green algae in long-spanning geyser runoff.",
+                "cap": "Very Picky Algae",
+                "desc": "Unlike a plethora of other places in Yellowstone, Norris' long runoff trails may harbor algae. Unlike thermo(acido)philic bacteria, the algae require a sweet spot, hence the lacking growth, the water almost next to it being too hot for growth."
+            },
+            {
+                "src": "images/Yellowstone_26/norrisspring.webp",
+                "alt": "Emerald Spring, a bit blue though.",
+                "cap": "Beautiful Spring",
+                "desc": "Pictured here is Emerald Spring, the name only somewhat misleading. Periodically, the spring may appear to be green, due in part to the brilliant blue water, combined with sulfur deposits lining the walls. Behind it and to the left, you can see its runoff."
+            }
+        ]
+    },
+    {
+        "name": "Midway Geyser Basin",
+        "about": "Midway Geyser Basin is home to a variety of very large hot springs, themselves harboring a vast amount of microorganisms, Among the largest is Grand prismatic, a huge, breathtaking hot spring with runoff spanning a vast amount of the rocks surrounding it, harboring many hundreds of billions of microorganisms. The basin is also home to Excelsior Geyser, a large geyser that has been inactive for decades, and whose runoff is now a large stream leading to the Firehole River.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/grandprismatic.webp",
+                "alt": "Grand prismatic, with colorful runoff.",
+                "cap": "The One and Only",
+                "desc": "Pictured in this image is the famous Grand Prismatic, an incredibly large hot spring teeming with microorganisms. Step-like formations are visible here, along with different colored microorganisms showing the water's different temperatures."
+            },
+            {
+                "src": "images/Yellowstone_26/grandprismaticmicrobes.webp",
+                "alt": "Another picture of Grand Prismatic, focused on the runoff.",
+                "cap": "They Outnumber Us 100:1",
+                "desc": "Another picture of Grand Prismatic, this one focused primarily on the runoff. Whilst it might look like a small amount, several thousands of gallons pour out of this and the surrounding springs per minute, the water allowing millimeter-thick microbial mats to form."
+            },
+            {
+                "src": "images/Yellowstone_26/grandprismaticsmoke.webp",
+                "alt": "Grand Prismatic again, except a bit more visible.",
+                "cap": "Very Humid",
+                "desc": "This is a third picture of grand prismatic, showing more of the spring itself. The ambient layer of steam hovering over the spring can make taking pictures of its striking deep blue waters especially difficult, even somewhat infuriating."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/prismaticcloser.webp",
+                "alt": "A different picture of Grand Prismatic.",
+                "cap": "Very Reflective",
+                "desc": "A different angle of Grand Prismatic, showing yet more of its vibrant color, as well as patterns made by the microorganisms which populate it. These microorganisms so numerous, they make layered colonies atop each other, working symbiotically."
+            },
+            {
+                "src": "images/Yellowstone_26/prismaticspring.webp",
+                "alt": "A separate spring near Grand Prismatic.",
+                "cap": "The Ground is Dead",
+                "desc": "An entirely different spring, earlier along the walkway. Though it may not be as vibrant as Grand Prismatic, it is interesting in that the rocks that surround it are many dozens of layers of solidified microorganisms, all piled atop each other over many decades."
+            },
+            {
+                "src": "images/Yellowstone_26/reddragonfly.webp",
+                "alt": "A Flame Skimmer, a red dragonfly-like bug.",
+                "cap": "Red Dragonfly",
+                "desc": "This is a red dragonfly-like insect called a \"Flame Skimmer.\" We saw many before taking this, but this one was the only one we actually got a photo of. Despite lookling like the orangeish runoff that flows from the nearby springs, there is no correlation."
+            }
+        ]
+    },
+    {
+        "name": "Upper Geyser Basin",
+        "about": "This region of Yellowstone is by far the most populated and tourist-dense region, as it harbors every single predictable geyser in the park. These geysers are monitored, and the times they erupt are shown on both their app and the tourist center. My family and I were very lucky, having been able to witness four of the five major geysers erupt in total, three on this day. Notably, this basin is where the well-known Old Faithful is.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/castlegeyser_idle.webp",
+                "alt": "Castle Geyser, idle.",
+                "cap": "Geyserite Cone",
+                "desc": "This strange-looking mound is Castle Geyser. Its base has been built up by centuries of eruptions, causing it to form into a castle-like shape, hence the name. Despite being the second closest large geyser to the parking lot, it has nowhere to sit down."
+            },
+            {
+                "src": "images/Yellowstone_26/castlegeyser.webp",
+                "alt": "Castle Geyser, erupting.",
+                "cap": "It's a Very Long Eruption",
+                "desc": "This is Castle Geyser during its eruption phase, which my family got a good look at from grand geyser, given this eruption lasts up to 20 whole minutes. After the eruption stops, a 40-minute-long noisy steam phase begins, and then it takes thirteen hours to refill."
+            },
+            {
+                "src": "images/Yellowstone_26/grandgeyser.webp",
+                "alt": "Grand Geyser and its connected partners Turban Geyser and Vent Geyser erupting.",
+                "cap": "What's in a Name",
+                "desc": "The most grand geyser of the entire group, aptly named Grand Geyser, is uniquely connected to two other geysers: Vent, the thin spray, and Turban, the small formation between. It erupts up to 200 feet into the air, and has a variability  window of 4.5 hours."
+            },
+            {
+                "src": "images/Yellowstone_26/riversidegeyser.webp",
+                "alt": "A geyser beside a river. Riverside Geyser.",
+                "cap": "Not Much, I'll Tell You That",
+                "desc": "This marvelous, slightly-angled geyser is aptly named Riverside Geyser, and is among the most predictable of them, several signs of its eruption able to be seen before it does so. As you can see, the mist it erupts into the river can form a rainbow."
+            },
+            {
+                "src": "images/Yellowstone_26/grottogeyser.webp",
+                "alt": "A geyser that looks like a grotto.",
+                "cap": "Very Creative Name",
+                "desc": "As per usual, the naming is on point with this one, it's called Grotto Geyser. It's not predictable, but it is seen pouring out water at a somewhat constant rate. By the way, if you're wondering why Old Faithful isn't here, it's because it was boring in comparison."
+            },
+            {
+                "src": "images/Yellowstone_26/upperspring.webp",
+                "alt": "A spring present in the Upper Geyser Basin.",
+                "cap": "They Need Shoes",
+                "desc": "This is one of the many springs present within the Upper Geyser Basin, teeming with microbes in the warm and hot water. The dead trees which absorbed silica through their roots and died earned the name \"Bobby Socks\" trees, because of that peculiar look."
+            }
+        ]
+    },
+    {
+        "name": "Fountain Paint Pots",
+        "about": "",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/fountain1.webp",
+                "alt": "Fountain geyser erupting.",
+                "cap": "Crashing Waves at 182.1°F",
+                "desc": "This is Fountain Geyser. Though not as popular as the other geysers, it makes up for that by resembling an ocean wave as it erupts, and doing so for up to half an hour. When we arrived, we saw it erupting, and it hadn't stopped when we left."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/silexspring.webp",
+                "alt": "A large, pale blue spring, with a lot of runoff pictured in the background.",
+                "cap": "What Does Silex Mean",
+                "desc": "Though not very interesting-looking at first, Silex Spring's intrigue lies in what it does, not how it looks. It's overflowing for most of the year, its runoff painting the silica-bleached land with various colorful microorganisms."
+            },
+            {
+                "src": "images/Yellowstone_26/wasteland.webp",
+                "alt": "Silex Spring's runoff, edited in post to look cooler.",
+                "cap": "A Bit Saturated",
+                "desc": "Here's just some of the runoff from Silex Spring, edited in post to draw out more of a \"wasteland\" feel. Though it's a bit exaggerated here, the spring really does just have THAT MUCH runoff. The trees here died either from the runoff or its temperature."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/mudpot.webp",
+                "alt": "A bubbling pale white mudpot.",
+                "cap": "Not for the Skin",
+                "desc": "A bubbling, near boiling mudpot, created by sulfuric acid made by microorganisms nearby, dissolving the surrounding rock. Mudpots often change with the season, and due to summertime it looked like this. Due to hydrogen sulfide, these often smell awful."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/fountainfar.webp",
+                "alt": "Fountain Geyser from afar.",
+                "cap": "Deceptively Large",
+                "desc": "The fountain geyser and surrounding thermal fields from a small distance, showing the scale thanks to the people in the midground. Some of the geysers here erupt regularly if not constantly, and the water they erupt is visible here."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/fountaincloser.webp",
+                "alt": "Fountain Geyser, a bit closer.",
+                "cap": "Lotta Water",
+                "desc": "Fountain Geyser from a bit closer. This image allows closer detail of the sterilized and crystalized ground near the geysers, formed over years to centuries of eruptions. The temperature of the water can range from safe to touch to this altitude's boiling point."
+            }
+        ]
+    },
+    {
+        "name": "Wildlife and Extras",
+        "about": "West Thumb Geyser Basin is a collection of mudpots, springs, and inactive or unpredictable geysers located on the lower loop of Yellowstone's roads. The basin itself is located beside West Thumb lake, which has its own story, both visual and geothermal, to tell.",
+        "photos": [
+            {
+                "src": "images/Yellowstone_26/raven.webp",
+                "alt": "A raven.",
+                "cap": "Attempted Robbery",
+                "desc": "This funny thing is a raven. They're surprisingly common in Yellowstone, with several visible from a location at once, especially in the canyon. Ravens are smart birds; if you leave things unattended, they will undoubtedly attempt to get inside."
+            },
+            {
+                "src": "images/Yellowstone_26/grandcanyonvalley.webp",
+                "alt": "Yellowstone's grand canyon.",
+                "cap": "A Very Grand Canyon",
+                "desc": "This magnificent canyone is Yellowstone's very own Grand Canyon. The yellow sandstone present here is actually how Yellowstone got its name, believe it or not. And behind this point of view is the Lower Falls of the canyon, evident by the rainbow."
+            },
+            {
+                "src": "images/Yellowstone_26/yellowstonefalls_lower2.webp",
+                "alt": "Yellowstone's Lower Falls, with a rainbow visible.",
+                "cap": "Deafening",
+                "desc": "The Lower Falls of Yellowstone Grand Canyon, falling down several hundred feet. The scale here cannot be compared to the original—the canyon itself is up to four thousand feet wide and one and a half thousand feet deep. The waterfall itself is absurdly loud."
+            },
+            {
+                "src": "images/Yellowstone_26/ventsulfur.webp",
+                "alt": "Fumaroles leaking black sulfur, next to a river.",
+                "cap": "Probably Smells Horrible",
+                "desc": "These almost alien-looking formations are fumaroles, the black color coming from liquified sulfur seeping out of the holes. These aren't always visible though, and we were barely able to see smoke coming out of one of the vents."
+            },
+            {
+                "src": "images/Yellowstone_26/slantedrockclimbers.webp",
+                "alt": "Slanted rocks with people on them.",
+                "cap": "Surprising Find",
+                "desc": "These strange, slanted rocks came from a very large landslide that happened well before I was born. Atop some of them are people, showing just how enormous they are. There's a section of mountainside that's just these rocks, and they're all slanted."
+            },
+            {
+                "src": "images/Yellowstone_26/devils_slide.webp",
+                "alt": "Devil's Slide, with an interesting sky.",
+                "cap": "People Just Name Anything After The Devil These Days",
+                "desc": "This funky rock formation is Devil's Slide, a strange slanted mountain formation that my family and I could see from our hotel. This is near, not outside Yellowstone. Contrary to what you might think, there's little photo editing—the sky just looked like that."
+            },
+            {
+                "src": "images/Yellowstone_26/jennylake.webp",
+                "alt": "Jenny Lake, with the Grand Tetons in the background.",
+                "cap": "Beware the English Translation",
+                "desc": "This large lake is called Jenny Lake, and though not within Yellowstone, it is a worthwhile mention. Sitting right next to the Grand Tetons and a fault line, its bottom is peppered with small pebbles, which were thankfully able to be captured within the image."
+            },
+            {
+                "src": "images/Yellowstone_26/elk.webp",
+                "alt": "Elk.",
+                "cap": "Numerous, Mildly Annoying",
+                "desc": "This is a lot of elk, is what we all thought in unison. They're very common in and around Wyoming, and they create rather strange noises. The people who live around this area have gotten used to these Elk, and will not stop or heed, they will simply slow down."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/rhyoliteflow.webp",
+                "alt": "Rhyolite lava flows.",
+                "cap": "Preserved Nightmare",
+                "desc": "This formation is of rhyolite lava flows present within Firehole Canyon, originating from over 600,000 years ago. The strange shape formed from the rhyolite lava cooling as it flowed, layering on top of itself as a result. This is among my personal favorite formations."
+            },
+            {
+                "src": "images/Yellowstone_Assorted/curvedrhyolite.webp",
+                "alt": "Firehole Falls, with a very strange rock formation.",
+                "cap": "Gravity is a Myth",
+                "desc": "To the left is Firehole Falls, and to its right is a very strange curved rock formation. This was of course made by a similar lava flow to the previous image, except even more surreal. Uniquely, Firehole River is heated, meaning you can swim in it sometimes."
+            }
+        ]
+    }
+]

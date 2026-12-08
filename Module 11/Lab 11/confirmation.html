@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Confirmation Form</title>
+</head>
+
+<body>
+    <h2>Order confirmed! 🎉</h2>
+    <p id="greeting"></p>
+    <p id="container"></p>
+    <p id="extra"></p>
+    <p id="special"></p>
+
+    <img id="displayFlavor" src="#" width="300">
+    <script>
+        // Get name from URL query string
+        const urlParams = new URLSearchParams(window.location.search);
+        const name = urlParams.get("nameInput");
+        const flavor = urlParams.get("flavorInput");
+        const container = urlParams.get("container");
+        const toppings = urlParams.getAll("topping");
+        const specInstruct = (urlParams.get("specInstruct") ?? "").trim();
+        const image = document.getElementById("displayFlavor");
+
+        image.src = "images/" + flavor + ".jpg";
+
+        document.getElementById("greeting").textContent = "Thank you, " + name + "! We got your " + flavor + " order!";
+        if (!container) {
+            document.getElementById("container").textContent = "No container selected.";
+        } else {
+            document.getElementById("container").textContent = "Container: " + container;
+        }
+        if (toppings.length === 0) {
+            document.getElementById("extra").textContent = "No toppings selected.";
+        } else {
+            document.getElementById("extra").textContent = "Toppings: " + toppings.join(", ");
+        }
+        if (!specInstruct) {
+            document.getElementById("special").textContent = "No special instructions.";
+        } else {
+            document.getElementById("special").textContent = "Special Instructions: " + specInstruct;
+        }
+    </script>
+    <br>
+    <button type="button" onclick="window.print()">Print Your Order</button>
+</body>
+
+</html>

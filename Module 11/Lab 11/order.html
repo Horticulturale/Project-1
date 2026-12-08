@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Order Form</title>
+</head>
+
+<body>
+    <h1>🍦 Build Your Ice Cream:</h1>
+    <form action="confirmation.html" method="get" id="iceCream">
+        <label for="nameInput">Name:</label> <br>
+        <input type="text" id="nameInput" name="nameInput" minlength="2" maxlength="100" title="Enter your name." required>
+
+        <br><br>
+
+        <label for="flavorInput">Choose a flavor:</label> <br>
+        <select id="flavorInput" name="flavorInput" required pattern>
+            <option></option>
+            <option>Vanilla</option>
+            <option>Chocolate</option>
+            <option>Strawberry</option>
+        </select>
+
+        <br><br>
+
+        <p>Container:</p>
+        <input type="radio" id="cup" value="Cup" name="container">
+        <label for="cup">Cup</label>
+        <input type="radio" id="cone" value="Cone" name="container">
+        <label for="cone">Cone</label>
+
+        <br><br>
+
+        <p>Toppings:</p>
+        <input type="checkbox" id="sprinkles" name="topping" value="Sprinkles">
+        <label for="sprinkles">Sprinkles</label>
+        <input type="checkbox" id="chocoSauce" name="topping" value="Chocolate Sauce">
+        <label for="chocoSauce">Chocolate Sauce</label>
+        <input type="checkbox" id="whippedCream" name="topping" value="Whipped Cream">
+        <label for="whippedCream">Whipped Cream</label>
+        <input type="checkbox" id="chocoChips" name="topping" value="Chocolate Chips">
+        <label for="chocoChips">Chocolate Chips</label>
+        <input type="checkbox" id="nuts" name="topping" value="Nuts">
+        <label for="nuts">Nuts</label>
+
+        <br><br>
+
+        <label for="specInstruct">Special Instructions:</label><br>
+        <textarea id="specInstruct" name="specInstruct" rows="5" cols="30"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        const form = document.getElementById("iceCream");
+        const receivedName = document.getElementById("nameInput");
+
+        form.addEventListener("submit", function (event) {
+            const cleanName = receivedName.value.trim();
+            if (cleanName.length < receivedName.minLength) {
+                event.preventDefault();
+                return;
+            }
+            receivedName.value = cleanName;
+        });
+    </script>
+</body>
+
+</html>

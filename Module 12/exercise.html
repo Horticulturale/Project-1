@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /* 1 and 4 are incorrect*/
+        const course = { title: "Web Dev", enrolled: 22 };
+        console.log(JSON.stringify(course))
+
+        let getName = localStorage.getItem("username")
+        if (getName) {alert("welcome back," + getName)}
+        let name = prompt("Enter Name:")
+        localStorage.setItem("username", name)
+    </script>
+</body>
+
+</html>
