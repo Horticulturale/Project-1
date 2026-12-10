@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sent Message</title>
+    <title>Submission</title>
     <link rel="stylesheet" type="text/css" href="styles.css">
     <style>
         /* Header/logo Title */
@@ -50,26 +50,47 @@
     <nav class="navbar">
         <a href="index.html">Gallery</a>
         <a href="favorites.html">Favorites</a>
-        <a href="contact.html">Submissions and Contact</a>
+        <a href="contact.html">Contact Me</a>
     </nav>
 
     <main class="main">
 
-        <h1>Message Sent!</h1>
+        <p id="status" style="font-size:larger; font-weight:bold;">Message Sent!</p>
 
-        <!-- Displays the submitted message -->
+            <!-- Displays the submitted message -->
         <p id="name"></p>
         <p id="email"></p>
         <p id="message"></p>
-
-        <!-- Small script that shows the submitted message -->
+        <button id="resubmit" type="button" hidden>Send Another Message</button>
+        <!-- Small script that retrieves the submitted message from validation.js-->
         <script>
-            const urlParams = new URLSearchParams(window.location.search);
-            const name = urlParams.get("nameInput");
-            const email = urlParams.get("email");
-            const message = (urlParams.get("message") ?? "").trim();
+            const savedData = localStorage.getItem("submission");
+            const bigText = document.getElementById("status");
+            const namePar = document.getElementById("name");
+            const emailPar = document.getElementById("email");
+            const msgPar = document.getElementById("message");
 
-            document.getElementById("name").textContent = "Thank you, " + name + "! Your message, " + '"' + message + '"' + ", has been sent from " + email + " to me.";
+            if (savedData) {
+                const submission = JSON.parse(savedData);
+
+                namePar.textContent = "Thank you, " + submission.name + "!";
+                emailPar.textContent = "Email: " + submission.email;
+                msgPar.textContent = "Your message: " + submission.message;
+
+                // Removes submission from localStorage once submitted, so user can submit another form if desired.
+                const resubmission = document.getElementById("resubmit");
+                resubmission.hidden = false;
+
+                resubmission.addEventListener("click", function () {
+                    localStorage.removeItem("submission");
+                    window.location.href = "contact.html";
+                });
+            } else {
+                bigText.textContent = "No Submission Found. You may have also reloaded the page.";
+                namePar.textContent = "";
+                emailPar.textContent = "";
+                msgPar.textContent = "";
+            }
         </script>
 
     </main>
